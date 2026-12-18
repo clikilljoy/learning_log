@@ -71,7 +71,7 @@ python -m pip install -r requirements.txt
 python manage.py runserver
 ```
 
-Откройте [http://127.0.0.1:8000/](https://lopez-grant-breakfast-matrix.trycloudflare.com/)](https://lopez-grant-breakfast-matrix.trycloudflare.com/) и войдите как `admin / admin123`
+Откройте [http://127.0.0.1:8000/] и войдите как `admin / admin123`
 (или зарегистрируйте нового пользователя по ссылке Register).
 
 При следующем запуске достаточно шагов 1 и 3, затем `python manage.py runserver`.
